@@ -1,0 +1,13 @@
+{
+  "appId": "sabbaticalbros-live",
+  "firebaseConfig": {
+    "apiKey": "AIzaSyBKXjn38bJ_KM3kRkFsiGg64Y-SajaF2GA",
+    "authDomain": "sabbaticalbros.firebaseapp.com",
+    "projectId": "sabbaticalbros",
+    "storageBucket": "sabbaticalbros.firebasestorage.app",
+    "messagingSenderId": "423306531484",
+    "appId": "1:423306531484:web:6a7bc1deb92cf986cc1359",
+    "measurementId": "G-ZFDGKDG8SK"
+  },
+  "geminiApiKey": ""
+}
